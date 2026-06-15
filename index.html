@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pure09 Agency - الشريك الرقمي الأمثل</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            // تم ضبط درجات الأزرق لتطابق اللوغو تماماً وتمنح طابعاً فخماً متناسقاً
+                            blue: '#1652f0', 
+                            purple: '#6366f1',
+                            darkBg: '#0f172a',
+                            cardDark: '#1e293b'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#F8FAFC] text-slate-900 dark:bg-brand-darkBg dark:text-slate-100 relative overflow-x-hidden min-h-screen grid-bg scroll-smooth transition-colors duration-300">
+
+    <div class="absolute top-0 right-0 w-[500px] h-[500px] glow-brand-blue -z-10"></div>
+    <div class="absolute top-20 left-0 w-[600px] h-[600px] glow-brand-purple -z-10"></div>
+
+    <header class="w-full max-w-7xl mx-auto px-6 py-5 flex items-center justify-between sticky top-0 bg-[#F8FAFC]/80 dark:bg-brand-darkBg/80 backdrop-blur-md z-50 transition-colors duration-300">
+        <div class="flex items-center gap-3">
+            <div class="w-12 h-12 bg-white dark:bg-brand-cardDark rounded-xl flex items-center justify-center shadow-md border border-slate-100 dark:border-slate-700">
+                <img src="1.jpeg" alt="Pure09 Logo" class="w-10 h-10 object-contain">
+            </div>
+            <span class="text-2xl font-black tracking-tighter bg-gradient-to-r from-blue-600 to-indigo-500 bg-clip-text text-transparent">Pure09</span>
+        </div>
+
+        <nav class="hidden md:flex items-center bg-white/80 dark:bg-brand-cardDark/80 backdrop-blur-md border border-slate-200/60 dark:border-slate-700/50 rounded-full px-2 py-1.5 shadow-sm">
+            <a href="#" id="nav-home" class="text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/40 px-4 py-1.5 rounded-full text-sm font-bold transition">الرئيسية</a>
+            <a href="#about" id="nav-about" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-4 py-1.5 text-sm font-semibold transition">من نحن</a>
+            <a href="#services" id="nav-services" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-4 py-1.5 text-sm font-semibold transition">الخدمات</a>
+            <a href="#contact" id="nav-contact" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-4 py-1.5 text-sm font-semibold transition">اتصل بنا</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+            <button onclick="toggleLanguage()" id="langBtn" class="text-xs font-bold text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 bg-white dark:bg-brand-cardDark px-3 py-1.5 rounded-lg shadow-sm">EN</button>
+            <button onclick="toggleDarkMode()" class="p-2 text-slate-500 dark:text-slate-300 border border-slate-200 dark:border-slate-700 bg-white dark:bg-brand-cardDark rounded-lg shadow-sm transition">
+                <svg id="moonIcon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+                <svg id="sunIcon" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M12 5a7 7 0 100 14 7 7 0 000-14z"></path></svg>
+            </button>
+            <a href="https://wa.me/972598570240" target="_blank" id="btn-hire" class="bg-brand-blue text-white text-sm font-bold px-5 py-2 rounded-full transition shadow-md hover:opacity-90">وظفنا</a>
+        </div>
+    </header>
+
+    <main class="w-full max-w-7xl mx-auto px-6 pt-16 pb-32 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative">
+        <div class="lg:col-span-6 text-right z-10">
+            <div class="inline-flex items-center gap-2 bg-white dark:bg-brand-cardDark border border-slate-200 dark:border-slate-700 px-3 py-1 rounded-full shadow-sm mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span id="hero-badge" class="text-xs font-bold text-slate-600 dark:text-slate-300">Pure09: نبتكر لنقود المستقبل</span>
+            </div>
+            <h1 class="text-5xl md:text-6xl font-black leading-[1.2] mb-6" id="hero-title">
+                نصمم، نبرمج <br>
+                <span class="bg-gradient-to-l from-blue-600 via-indigo-500 to-purple-500 bg-clip-text text-transparent">ونقود نمو أعمالك.</span>
+            </h1>
+            <p class="text-lg text-slate-600 dark:text-slate-300 font-medium mb-10 max-w-2xl leading-relaxed" id="hero-desc">
+                وكالة رقمية متكاملة تقدم حلولاً برمجية، تصاميم إبداعية، واستراتيجيات تسويقية لتعزيز تواجدك الرقمي.
+            </p>
+            <div class="flex items-center gap-4">
+                <a href="https://wa.me/972598570240" target="_blank" id="hero-btn-start" class="bg-brand-blue text-white font-bold px-8 py-3.5 rounded-xl shadow-lg shadow-blue-500/30 transition hover:scale-105">ابدأ مشروعك</a>
+                <a href="#services" id="hero-btn-services" class="bg-white dark:bg-brand-cardDark border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white font-bold px-8 py-3.5 rounded-xl shadow-sm transition hover:bg-slate-50">خدماتنا</a>
+            </div>
+        </div>
+
+        <div class="lg:col-span-6 relative min-h-[540px] flex items-center justify-center lg:justify-start">
+            <div class="absolute top-0 right-0 w-64 bg-white/90 dark:bg-brand-cardDark/90 backdrop-blur border border-slate-200 dark:border-slate-700 p-4 rounded-2xl shadow-xl z-30">
+                <div class="flex items-center gap-3 mb-2">
+                    <div class="w-7 h-7 bg-blue-600 rounded-lg flex items-center justify-center text-white text-xs font-bold">&lt;/&gt;</div>
+                    <h4 class="text-xs font-black s-title-1">برمجة مواقع وتطبيقات</h4>
+                </div>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 s-desc-1">بناء أنظمة متكاملة وتطبيقات جوال ومواقع ويب بأعلى كفاءة.</p>
+            </div>
+
+            <div class="absolute top-16 left-4 w-64 bg-white/90 dark:bg-brand-cardDark/90 backdrop-blur border border-slate-200 dark:border-slate-700 p-4 rounded-2xl shadow-xl z-20">
+                <div class="flex items-center gap-3 mb-2">
+                    <div class="w-7 h-7 bg-indigo-600 rounded-lg flex items-center justify-center text-white text-xs">✦</div>
+                    <h4 class="text-xs font-black s-title-2">تصميم UI/UX</h4>
+                </div>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 s-desc-2">تصميم واجهات مستخدم جذابة وتجربة استخدام تضمن ولاء عملائك.</p>
+            </div>
+
+            <div class="absolute top-36 right-12 w-64 bg-white/90 dark:bg-brand-cardDark/90 backdrop-blur border border-slate-200 dark:border-slate-700 p-4 rounded-2xl shadow-xl z-10">
+                <div class="flex items-center gap-3 mb-2">
+                    <div class="w-7 h-7 bg-purple-600 rounded-lg flex items-center justify-center text-white text-xs">🎨</div>
+                    <h4 class="text-xs font-black s-title-3">تصميم جرافيكي</h4>
+                </div>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 s-desc-3">صناعة هويات بصرية وشعارات تعكس قوة واحترافية علامتك التجارية.</p>
+            </div>
+
+            <div class="absolute bottom-40 left-16 w-64 bg-white/90 dark:bg-brand-cardDark/90 backdrop-blur border border-slate-200 dark:border-slate-700 p-4 rounded-2xl shadow-xl z-30">
+                <div class="flex items-center gap-3 mb-2">
+                    <div class="w-7 h-7 bg-emerald-500 rounded-lg flex items-center justify-center text-white text-xs">📈</div>
+                    <h4 class="text-xs font-black s-title-4">التسويق الإلكتروني</h4>
+                </div>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 s-desc-4">إدارة حملات إعلانية ذكية واستراتيجيات نمو تضمن لك الصدارة.</p>
+            </div>
+
+            <div class="absolute bottom-20 right-4 w-64 bg-white/90 dark:bg-brand-cardDark/90 backdrop-blur border border-slate-200 dark:border-slate-700 p-4 rounded-2xl shadow-xl z-40">
+                <div class="flex items-center gap-3 mb-2">
+                    <div class="w-7 h-7 bg-amber-500 rounded-lg flex items-center justify-center text-white text-xs">📱</div>
+                    <h4 class="text-xs font-black s-title-5">إدارة الصفحات الرقمية</h4>
+                </div>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 s-desc-5">صناعة المحتوى وجدولة المنشورات مع التفاعل الشامل لبناء مجتمع حيوي.</p>
+            </div>
+
+            <div class="absolute bottom-0 left-0 w-64 bg-white/90 dark:bg-brand-cardDark/90 backdrop-blur border border-slate-200 dark:border-slate-700 p-4 rounded-2xl shadow-xl z-50">
+                <div class="flex items-center gap-3 mb-2">
+                    <div class="w-7 h-7 bg-green-500 rounded-lg flex items-center justify-center text-white text-xs">🛍️</div>
+                    <h4 class="text-xs font-black s-title-6">تصميم متاجر سلة</h4>
+                </div>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 s-desc-6">بناء وتخصيص متاجر إلكترونية متكاملة على منصة سلة تزيد مبيعاتك.</p>
+            </div>
+        </div>
+    </main>
+
+    <section id="about" class="w-full max-w-4xl mx-auto px-6 py-24 border-t border-slate-200/60 dark:border-slate-800 text-center">
+        <h2 class="text-3xl md:text-5xl font-black mb-8" id="about-title">وكالة Pure09 الإبداعية</h2>
+        <p class="text-lg text-slate-600 dark:text-slate-300 leading-[1.8] mb-12" id="about-desc">
+            نحن فريق من المبدعين والمهندسين الذين اجتمعوا تحت سقف Pure09 لهدف واحد: تقديم حلول رقمية تتجاوز التوقعات. نحن لا نكتفي بالعمل، بل نشاركك النجاح، حيث نوظف خبراتنا في البرمجة والتصميم والتسويق لبناء صرح رقمي قوي لشركتك.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="p-6 bg-white dark:bg-brand-cardDark rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800">
+                <h4 class="font-black text-blue-600 mb-2" id="val-t1">رؤيتنا</h4>
+                <p class="text-sm text-slate-500" id="val-d1">أن نكون الوجهة الأولى لكل شركة تطمح للتميز الرقمي العالمي.</p>
+            </div>
+            <div class="p-6 bg-white dark:bg-brand-cardDark rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800">
+                <h4 class="font-black text-indigo-600 mb-2" id="val-t2">رسالتنا</h4>
+                <p class="text-sm text-slate-500" id="val-d2">تمكين الأعمال عبر أدوات تكنولوجية مبتكرة وتصاميم تخطف الأنظار.</p>
+            </div>
+            <div class="p-6 bg-white dark:bg-brand-cardDark rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800">
+                <h4 class="font-black text-purple-600 mb-2" id="val-t3">قيمنا</h4>
+                <p class="text-sm text-slate-500" id="val-d3">الشفافية، الجودة الفائقة، والالتزام المطلق بالنتائج النهائية.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="w-full max-w-7xl mx-auto px-6 py-24 border-t border-slate-200/60 dark:border-slate-800 scroll-mt-24">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-black mb-4" id="services-section-title">الخدمات التي نقدمها</h2>
+            <p class="text-slate-500 dark:text-slate-400 text-base" id="services-section-desc">حلول رقمية مبتكرة مبنية بأحدث الأدوات والتقنيات لتلائم حجم علامتك التجارية.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="p-8 bg-white dark:bg-brand-cardDark border border-slate-100 dark:border-slate-800 rounded-3xl shadow-sm hover-card">
+                <div class="w-12 h-12 bg-blue-100 dark:bg-blue-900/50 rounded-xl flex items-center justify-center text-blue-600 text-xl mb-6">&lt;/&gt;</div>
+                <h3 class="text-xl font-black mb-3 s-title-1">برمجة مواقع وتطبيقات</h3>
+                <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed s-desc-1">بناء أنظمة متكاملة وتطبيقات جوال ومواقع ويب بأعلى كفاءة.</p>
+            </div>
+            <div class="p-8 bg-white dark:bg-brand-cardDark border border-slate-100 dark:border-slate-800 rounded-3xl shadow-sm hover-card">
+                <div class="w-12 h-12 bg-indigo-100 dark:bg-indigo-900/50 rounded-xl flex items-center justify-center text-indigo-600 text-xl mb-6">✦</div>
+                <h3 class="text-xl font-black mb-3 s-title-2">تصميم UI/UX</h3>
+                <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed s-desc-2">تصميم واجهات مستخدم جذابة وتجربة استخدام تضمن ولاء عملائك.</p>
+            </div>
+            <div class="p-8 bg-white dark:bg-brand-cardDark border border-slate-100 dark:border-slate-800 rounded-3xl shadow-sm hover-card">
+                <div class="w-12 h-12 bg-purple-100 dark:bg-purple-900/50 rounded-xl flex items-center justify-center text-purple-600 text-xl mb-6">🎨</div>
+                <h3 class="text-xl font-black mb-3 s-title-3">تصميم جرافيكي</h3>
+                <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed s-desc-3">صناعة هويات بصرية وشعارات تعكس قوة وااحترافية علامتك التجارية.</p>
+            </div>
+            <div class="p-8 bg-white dark:bg-brand-cardDark border border-slate-100 dark:border-slate-800 rounded-3xl shadow-sm hover-card">
+                <div class="w-12 h-12 bg-emerald-100 dark:bg-emerald-900/50 rounded-xl flex items-center justify-center text-emerald-600 text-xl mb-6">📈</div>
+                <h3 class="text-xl font-black mb-3 s-title-4">التسويق الإلكتروني</h3>
+                <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed s-desc-4">إدارة حملات إعلانية ذكية واستراتيجيات نمو تضمن لك الصدارة في السوق.</p>
+            </div>
+            <div class="p-8 bg-white dark:bg-brand-cardDark border border-slate-100 dark:border-slate-800 rounded-3xl shadow-sm hover-card">
+                <div class="w-12 h-12 bg-amber-100 dark:bg-amber-900/50 rounded-xl flex items-center justify-center text-amber-600 text-xl mb-6">📱</div>
+                <h3 class="text-xl font-black mb-3 s-title-5">إدارة الصفحات الرقمية</h3>
+                <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed s-desc-5">صناعة المحتوى وجدولة المنشورات مع التفاعل الشامل لبناء مجتمع حيوي.</p>
+            </div>
+            <div class="p-8 bg-white dark:bg-brand-cardDark border border-slate-100 dark:border-slate-800 rounded-3xl shadow-sm hover-card">
+                <div class="w-12 h-12 bg-green-100 dark:bg-green-900/50 rounded-xl flex items-center justify-center text-green-600 text-xl mb-6">🛍️</div>
+                <h3 class="text-xl font-black mb-3 s-title-6">تصميم وتجهيز متاجر سلة</h3>
+                <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed s-desc-6">بناء وتخصيص متاجر إلكترونية متكاملة على منصة سلة تضمن تجربة شراء سلسة وتزيد مبيعاتك.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="w-full bg-white dark:bg-brand-cardDark border-t border-slate-200 dark:border-slate-800 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16 text-right">
+            <div>
+                <div class="flex items-center gap-2 mb-4">
+                    <img src="1.jpeg" alt="Pure09 Logo" class="w-8 h-8">
+                    <span class="text-xl font-black dark:text-white">Pure09</span>
+                </div>
+                <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed" id="footer-desc">
+                    نبتكر حلولاً رقمية ذكية تناسب طموحاتك وتدفع أعمالك نحو القمة.
+                </p>
+            </div>
+            <div>
+                <h5 class="font-black mb-6" id="f-title-1">روابط سريعة</h5>
+                <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+                    <li><a href="#" class="hover:text-brand-blue transition id-home">الرئيسية</a></li>
+                    <li><a href="#about" class="hover:text-brand-blue transition id-about">من نحن</a></li>
+                    <li><a href="#services" class="hover:text-brand-blue transition id-services">الخدمات</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-black mb-6" id="f-title-2">تواصل معنا</h5>
+                <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400 font-medium">
+                    <li><a href="mailto:pure09agency@gmail.com" class="hover:text-brand-blue transition">pure09agency@gmail.com</a></li>
+                    <li><a href="https://wa.me/972598570240" target="_blank" class="hover:text-emerald-500 transition font-mono">+972 59-857-0240</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-black mb-6" id="f-title-3">تابعنا</h5>
+                <div class="flex gap-4">
+                    <a href="https://wa.me/972598570240" target="_blank" class="w-10 h-10 bg-slate-50 dark:bg-slate-800 rounded-full flex items-center justify-center hover:bg-[#25D366] text-slate-700 dark:text-slate-300 hover:text-white transition-all shadow-sm group" title="WhatsApp">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.625 1.451 5.437.002 9.852-4.41 9.855-9.85.002-2.636-1.022-5.114-2.882-6.978C16.325 1.913 13.85 .887 11.216.887c-5.442 0-9.86 4.414-9.863 9.858a9.819 9.819 0 0 0 1.5 5.045l-.465 1.701.378-.137zm11.233-6.175c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.501-.669-.51l-.57-.011c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                        </svg>
+                    </a>
+                    
+                    <a href="https://x.com/agencypure09" target="_blank" class="w-10 h-10 bg-slate-50 dark:bg-slate-800 rounded-full flex items-center justify-center hover:bg-black text-slate-700 dark:text-slate-300 hover:text-white transition-all shadow-sm group" title="X">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://www.instagram.com/pure09agency" target="_blank" class="w-10 h-10 bg-slate-50 dark:bg-slate-800 rounded-full flex items-center justify-center hover:bg-gradient-to-tr hover:from-[#f9ce34] hover:via-[#ee2a7b] hover:to-[#6228d7] text-slate-700 dark:text-slate-300 hover:text-white transition-all shadow-sm group" title="Instagram">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-xs text-slate-400 dark:text-slate-500 border-t border-slate-100 dark:border-slate-800 pt-8" id="footer-rights">
+            جميع الحقوق محفوظة &copy; 2026 لوكالة Pure09 الرقمية.
+        </div>
+    </footer>
+
+    <script>
+        function toggleDarkMode() {
+            document.documentElement.classList.toggle('dark');
+        }
+
+        // قاموس الترجمة الفوري الشامل والمحاذي بالكامل
+        const translations = {
+            ar: {
+                navHome: "الرئيسية", navAbout: "من نحن", navServices: "الخدمات", navContact: "اتصل بنا", btnHire: "وظفنا",
+                heroBadge: "Pure09: نبتكر لنقود المستقبل",
+                heroTitle: 'نصمم، نبرمج <br> <span class="bg-gradient-to-l from-blue-600 via-indigo-500 to-purple-500 bg-clip-text text-transparent">ونقود نمو أعمالك.</span>',
+                heroDesc: "وكالة رقمية متكاملة تقدم حلولاً برمجية، تصاميم إبداعية، واستراتيجيات تسويقية لتعزيز تواجدك الرقمي.",
+                heroBtnStart: "ابدأ مشروعك", heroBtnServices: "خدماتنا",
+                sTitle1: "برمجة مواقع وتطبيقات", sDesc1: "بناء أنظمة متكاملة وتطبيقات جوال ومواقع ويب بأعلى كفاءة.",
+                sTitle2: "تصميم UI/UX", sDesc2: "تصميم واجهات مستخدم جذابة وتجربة استخدام تضمن ولاء عملائك.",
+                sTitle3: "تصميم جرافيكي", sDesc3: "صناعة هويات بصرية وشعارات تعكس قوة واحترافية علامتك التجارية.",
+                sTitle4: "التسويق الإلكتروني", sDesc4: "إدارة حملات إعلانية ذكية واستراتيجيات نمو تضمن لك الصدارة في السوق.",
+                sTitle5: "إدارة الصفحات الرقمية", sDesc5: "صناعة المحتوى وجدولة المنشورات مع التفاعل الشامل لبناء مجتمع حيوي.",
+                sTitle6: "تصميم وتجهيز متاجر سلة", sDesc6: "بناء وتخصيص متاجر إلكترونية متكاملة على منصة سلة تضمن تجربة شراء سلسة وتزيد مبيعاتك.",
+                aboutTitle: "وكالة Pure09 الإبداعية", aboutDesc: "نحن فريق من المبدعين والمهندسين الذين اجتمعوا تحت سقف Pure09 لهدف واحد: تقديم حلول رقمية تتجاوز التوقعات. نحن لا نكتفي بالعمل، بل نشاركك النجاح.",
+                valT1: "رؤيتنا", valD1: "أن نكون الوجهة الأولى لكل شركة تطمح للتميز الرقمي العالمي.",
+                valT2: "رسالتنا", valD2: "تمكين الأعمال عبر أدوات تكنولوجية مبتكرة وتصاميم تخطف الأنظار.",
+                valT3: "قيمنا", valD3: "الشفافية، الجودة الفائقة، والالتزام المطلق بالنتائج النهائية.",
+                servicesSecTitle: "الخدمات التي نقدمها", servicesSecDesc: "حلول رقمية مبتكرة مبنية بأحدث الأدوات والتقنيات لتلائم حجم علامتك التجارية.",
+                fTitle1: "روابط سريعة", fTitle2: "تواصل معنا", fTitle3: "تابعنا", footerDesc: "نبتكر حلولاً رقمية ذكية تناسب طموحاتك وتدفع أعمالك نحو القمة.", footerRights: "جميع الحقوق محفوظة &copy; 2026 لوكالة Pure09 الرقمية."
+            },
+            en: {
+                navHome: "Home", navAbout: "About Us", navServices: "Services", navContact: "Contact", btnHire: "Hire Us",
+                heroBadge: "Pure09: Innovating for the future",
+                heroTitle: 'We Design, Program <br> <span class="bg-gradient-to-r from-blue-600 via-indigo-500 to-purple-500 bg-clip-text text-transparent">And Lead Your Growth.</span>',
+                heroDesc: "An integrated digital agency providing software solutions, creative designs, and marketing strategies.",
+                heroBtnStart: "Get Started", heroBtnServices: "Our Services",
+                sTitle1: "Web & App Development", sDesc1: "Building integrated systems, mobile apps, and high-efficiency websites.",
+                sTitle2: "UI/UX Design", sDesc2: "Designing attractive user interfaces and seamless user experiences.",
+                sTitle3: "Graphic Design", sDesc3: "Creating visual identities and luxury logos that reflect brand authority.",
+                sTitle4: "Digital Marketing", sDesc4: "Smart ad campaign management and growth strategies to lead the market.",
+                sTitle5: "Digital Pages Management", sDesc5: "Content creation, scheduling, and comprehensive engagement for brand growth.",
+                sTitle6: "Salla Stores Design", sDesc6: "Building and customizing online stores on Salla platform to boost sales and enhance shopping experience.",
+                aboutTitle: "Pure09 Creative Agency", aboutDesc: "We are a team of creators and engineers united under Pure09 with one goal: delivering digital solutions that exceed expectations.",
+                valT1: "Vision", valD1: "To be the premier destination for every company aspiring for global digital excellence.",
+                valT2: "Mission", valD2: "Empowering businesses through innovative tech tools and stunning designs.",
+                valT3: "Values", valD3: "Transparency, superior quality, and total commitment to final results.",
+                servicesSecTitle: "Services We Provide", servicesSecDesc: "Innovative digital solutions built with the latest tools to fit your brand size.",
+                fTitle1: "Quick Links", fTitle2: "Contact Us", fTitle3: "Follow Us", footerDesc: "We create smart digital solutions tailored to your ambitions.", footerRights: "All rights reserved &copy; 2026 Pure09 Digital Agency."
+            }
+        };
+
+        function toggleLanguage() {
+            const btn = document.getElementById('langBtn');
+            const currentDir = document.documentElement.dir;
+            const lang = currentDir === 'rtl' ? 'en' : 'ar';
+            
+            document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+            document.documentElement.lang = lang;
+            btn.innerText = lang === 'ar' ? 'EN' : 'AR';
+
+            const footerBlocks = document.querySelectorAll('footer > div > div');
+            footerBlocks.forEach(el => {
+                if(lang === 'en') { el.classList.remove('text-right'); el.classList.add('text-left'); }
+                else { el.classList.remove('text-left'); el.classList.add('text-right'); }
+            });
+            const heroBlock = document.querySelector('main > div:first-child');
+            if(lang === 'en') { heroBlock.classList.remove('text-right'); heroBlock.classList.add('text-left'); }
+            else { heroBlock.classList.remove('text-left'); heroBlock.classList.add('text-right'); }
+
+            document.getElementById('nav-home').innerText = translations[lang].navHome;
+            document.getElementById('nav-about').innerText = translations[lang].navAbout;
+            document.getElementById('nav-services').innerText = translations[lang].navServices;
+            document.getElementById('nav-contact').innerText = translations[lang].navContact;
+            document.getElementById('btn-hire').innerText = translations[lang].btnHire;
+            document.getElementById('hero-badge').innerText = translations[lang].heroBadge;
+            document.getElementById('hero-title').innerHTML = translations[lang].heroTitle;
+            document.getElementById('hero-desc').innerText = translations[lang].heroDesc;
+            document.getElementById('hero-btn-start').innerText = translations[lang].heroBtnStart;
+            document.getElementById('hero-btn-services').innerText = translations[lang].heroBtnServices;
+            document.getElementById('about-title').innerText = translations[lang].aboutTitle;
+            document.getElementById('about-desc').innerText = translations[lang].aboutDesc;
+            document.getElementById('val-t1').innerText = translations[lang].valT1;
+            document.getElementById('val-d1').innerText = translations[lang].valD1;
+            document.getElementById('val-t2').innerText = translations[lang].valT2;
+            document.getElementById('val-d2').innerText = translations[lang].valD2;
+            document.getElementById('val-t3').innerText = translations[lang].valT3;
+            document.getElementById('val-d3').innerText = translations[lang].valD3;
+            document.getElementById('services-section-title').innerText = translations[lang].servicesSecTitle;
+            document.getElementById('services-section-desc').innerText = translations[lang].servicesSecDesc;
+            document.getElementById('f-title-1').innerText = translations[lang].fTitle1;
+            document.getElementById('f-title-2').innerText = translations[lang].fTitle2;
+            document.getElementById('f-title-3').innerText = translations[lang].fTitle3;
+            document.getElementById('footer-desc').innerText = translations[lang].footerDesc;
+            document.getElementById('footer-rights').innerHTML = translations[lang].footerRights;
+
+            document.querySelectorAll('.s-title-1').forEach(el => el.innerText = translations[lang].sTitle1);
+            document.querySelectorAll('.s-desc-1').forEach(el => el.innerText = translations[lang].sDesc1);
+            document.querySelectorAll('.s-title-2').forEach(el => el.innerText = translations[lang].sTitle2);
+            document.querySelectorAll('.s-desc-2').forEach(el => el.innerText = translations[lang].sDesc2);
+            document.querySelectorAll('.s-title-3').forEach(el => el.innerText = translations[lang].sTitle3);
+            document.querySelectorAll('.s-desc-3').forEach(el => el.innerText = translations[lang].sDesc3);
+            document.querySelectorAll('.s-title-4').forEach(el => el.innerText = translations[lang].sTitle4);
+            document.querySelectorAll('.s-desc-4').forEach(el => el.innerText = translations[lang].sDesc4);
+            document.querySelectorAll('.s-title-5').forEach(el => el.innerText = translations[lang].sTitle5);
+            document.querySelectorAll('.s-desc-5').forEach(el => el.innerText = translations[lang].sDesc5);
+            document.querySelectorAll('.s-title-6').forEach(el => el.innerText = translations[lang].sTitle6);
+            document.querySelectorAll('.s-desc-6').forEach(el => el.innerText = translations[lang].sDesc6);
+            
+            document.querySelectorAll('.id-home').forEach(el => el.innerText = translations[lang].navHome);
+            document.querySelectorAll('.id-about').forEach(el => el.innerText = translations[lang].navAbout);
+            document.querySelectorAll('.id-services').forEach(el => el.innerText = translations[lang].navServices);
+        }
+    </script>
+</body>
+</html>
